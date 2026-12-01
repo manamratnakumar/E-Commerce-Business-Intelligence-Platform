@@ -1,10 +1,10 @@
  03. Data Cleaning & Data Quality
 
- Overview
+ Overview:
 
 Data cleaning is an essential step in preparing reliable datasets for business analysis. The collected e-commerce datasets were examined to identify data quality issues and ensure consistency across the tables.
 
- Data Quality Checks
+ Data Quality Checks:
 
 The following validation checks were performed as part of the data preparation process:
 
@@ -39,11 +39,11 @@ The following validation checks were performed as part of the data preparation p
 4. Investigated missing values, duplicates and inconsistent records.
 5. Prepared the validated datasets for SQL analysis, Python exploration and Power BI reporting.
 
- Outcome
+ Outcome:
 
 The data quality assessment helped identify potential issues and establish a structured foundation for reliable business analysis and dashboard development.
 
-Tools Used
+Tools Used:
 
 - SQL Server Management Studio (SSMS)
 - SQL
