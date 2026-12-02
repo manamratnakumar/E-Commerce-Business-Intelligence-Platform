@@ -172,6 +172,8 @@ Developed an interactive multi-page Power BI dashboard to monitor business perfo
 
 ## 📊 Power BI Dashboard Showcase
 
+## Power BI Dashboard Showcase
+
 ### 1. Executive Sales & Business Performance
 ![Executive Overview](06_PowerBI_Dashboard/Screenshots/Executive_Overview.webp)
 
@@ -180,7 +182,6 @@ Developed an interactive multi-page Power BI dashboard to monitor business perfo
 
 ### 3. Product, Profitability & Operations Analytics
 ![Product Operations](06_PowerBI_Dashboard/Screenshots/Product_Profitability_Operations.webp)
-
 **Download the interactive Power BI dashboard:**
 
 [Download Power BI Dashboard (.pbix)](https://drive.google.com/file/d/18iJhcSk8dajJILkJOlD6SD5fMvif-Mtz/view?usp=drive_link)
