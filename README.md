@@ -34,8 +34,6 @@ The analysis covers completed transactions from January 2019 to January 2024.
 | Inventory Records | 490,705 |
 | Distribution Centers | 10 |
 
-*Metrics are based on the definitions and analytical populations used in the Python analysis.*
-
 ---
 
 ## Business Problem
