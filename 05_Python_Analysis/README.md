@@ -198,10 +198,11 @@ The complete Python analysis notebook includes:
 - Business-focused visualizations.
 - Executive recommendations.
 
-## 9. Notebook
+#### 9. Python Analysis Notebook
 
-[Open Python Analysis Notebook](./Ecommerce_Business_Intelligence_Analysis.ipynb)
+Explore the complete Python analysis, including data cleaning, feature engineering, exploratory data analysis, customer analytics, product analysis, statistical testing, and visualizations.
 
+[**Open Python Analysis Notebook (.ipynb)**](https://github.com/manamratnakumar/E-Commerce-Business-Intelligence-Platform/blob/main/05_Python_Analysis/Ecommerce_%20Business%20_%20Intelligence_%20Analysis%20%20%281%29.ipynb)
 ## 10. Repository
 
 [E-Commerce Business Intelligence Platform](https://github.com/manamratnakumar/E-Commerce-Business-Intelligence-Platform)
