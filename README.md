@@ -173,20 +173,23 @@ Developed an interactive multi-page Power BI dashboard to monitor business perfo
 ## 📊 Power BI Dashboard Showcase
 
 ## Power BI Dashboard Showcase
-
 ## 📸 Power BI Dashboard Previews
 
 ### 1. Executive Sales & Business Performance
 
-![Executive Overview](https://raw.githubusercontent.com/manamratnakumar/E-Commerce-Business-Intelligence-Platform/main/06_PowerBI_Dashboard/Screenshots/Executive_Overview.webp)
+![Executive Overview](06_PowerBI_Dashboard/PowerBI_Dashboard/Executive_Overview.png)
 
 ### 2. Customer Intelligence & Retention Analytics
 
-![Customer Intelligence](https://raw.githubusercontent.com/manamratnakumar/E-Commerce-Business-Intelligence-Platform/main/06_PowerBI_Dashboard/Screenshots/Customer_Intelligence.webp)
+![Customer Intelligence](06_PowerBI_Dashboard/PowerBI_Dashboard/Customer_Intelligence.png)
 
 ### 3. Product, Profitability & Operations Analytics
 
-![Product Profitability](https://raw.githubusercontent.com/manamratnakumar/E-Commerce-Business-Intelligence-Platform/main/06_PowerBI_Dashboard/Screenshots/Product_Profitability_Operations.webp)
+![Product Profitability](06_PowerBI_Dashboard/PowerBI_Dashboard/Product_Profitability_Operations.png)
+
+### Interactive Power BI Dashboard
+
+[Download Power BI Dashboard (.pbix)](https://drive.google.com/file/d/18iJhcSk8dajJILkJOlD6SD5fMvif-Mtz/view?usp=drive_link)
 [Download Power BI Dashboard (.pbix)](https://drive.google.com/file/d/18iJhcSk8dajJILkJOlD6SD5fMvif-Mtz/view?usp=drive_link)
 [Explore Power BI Dashboard](06_PowerBI_Dashboard/)
 
