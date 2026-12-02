@@ -189,8 +189,6 @@ Developed an interactive multi-page Power BI dashboard to monitor business perfo
 
 ### Interactive Power BI Dashboard
 
-[Download Power BI Dashboard (.pbix)](https://drive.google.com/file/d/18iJhcSk8dajJILkJOlD6SD5fMvif-Mtz/view?usp=drive_link)
-
 [Explore Power BI Dashboard](06_PowerBI_Dashboard/)
 
 [Download Power BI Dashboard (.pbix)](https://drive.google.com/uc?export=download&id=18iJhcSk8dajJILkJOlD6SD5fMvif-Mtz)
