@@ -23,8 +23,9 @@ Developed a multi-page Power BI dashboard to analyze e-commerce sales, customer 
 
 ### Download Power BI File
 
-**[Click here to download the Power BI Dashboard (.pbix)](https://drive.google.com/file/d/18iJhcSk8dajJILkJOlD6SD5fMvif-Mtz/view?usp=drive_link)**
+## Download Power BI Dashboard
 
+[Download Ecommerce Business Intelligence Dashboard (.pbix)](https://drive.google.com/uc?export=download&id=18iJhcSk8dajJILkJOlD6SD5fMvif-Mtz)
 **Technology:** Microsoft Power BI Desktop  
 **File Format:** PBIX  
 **Hosting:** Google Drive
