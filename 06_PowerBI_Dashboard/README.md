@@ -93,62 +93,62 @@ The following are core analytical measure patterns used for the dashboard. Adjus
 
 ### 5.1 Revenue and Sales Measures
 
-**Total Revenue**
-```dax
+Total Revenue
+dax
 Total Revenue =
 SUM(Order_Items[sale_price])
-```
+
 
 **Total Orders**
-```dax
+dax
 Total Orders =
 DISTINCTCOUNT(Orders[order_id])
-```
+
 
 **Total Customers**
-```dax
+dax
 Total Customers =
 DISTINCTCOUNT(Users[id])
-```
+
 
 **Average Order Value**
-```dax
+dax
 Average Order Value =
 DIVIDE(
     [Total Revenue],
     [Total Orders],
     0
 )
-```
+
 
 ### 5.2 Profitability Measures
 
 **Total Cost**
-```dax
+dax
 Total Cost =
 SUM(Order_Items[cost])
-```
+
 
 **Gross Profit**
-```dax
+dax
 Gross Profit =
 [Total Revenue] - [Total Cost]
-```
+
 
 **Gross Profit Margin**
-```dax
+dax
 Gross Profit Margin =
 DIVIDE(
     [Gross Profit],
     [Total Revenue],
     0
 )
-```
+
 
 ### 5.3 Customer Analytics Measures
 
 **Repeat Customers**
-```dax
+dax
 Repeat Customers =
 COUNTROWS(
     FILTER(
@@ -158,62 +158,62 @@ COUNTROWS(
         ) > 1
     )
 )
-```
+
 
 **Repeat Purchase Rate**
-```dax
+dax
 Repeat Purchase Rate =
 DIVIDE(
     [Repeat Customers],
     [Total Customers],
     0
 )
-```
+
 
 **Average Orders per Customer**
-```dax
+dax
 Average Orders per Customer =
 DIVIDE(
     [Total Orders],
     [Total Customers],
     0
 )
-```
+
 
 ### 5.4 Time Intelligence Measures
 
 **Previous Year Revenue**
-```dax
+dax
 Previous Year Revenue =
 CALCULATE(
     [Total Revenue],
     SAMEPERIODLASTYEAR('Date'[Date])
 )
-```
+
 
 **Year-over-Year Revenue Growth**
-```dax
+dax
 YoY Revenue Growth % =
 DIVIDE(
     [Total Revenue] - [Previous Year Revenue],
     [Previous Year Revenue],
     0
 )
-```
+
 
 **Year-to-Date Revenue**
-```dax
+dax
 YTD Revenue =
 TOTALYTD(
     [Total Revenue],
     'Date'[Date]
 )
-```
+
 
 ### 5.5 Operational Analytics Measures
 
 **Average Fulfilment Time**
-```dax
+dax
 Average Fulfilment Time =
 AVERAGEX(
     FILTER(
@@ -227,11 +227,11 @@ AVERAGEX(
         DAY
     )
 )
-```
+
 
 **Product Return Rate**
 
-```dax
+dax
 Product Return Rate =
 DIVIDE(
     [Returned Items],
@@ -240,13 +240,12 @@ DIVIDE(
 )
 ```
 
-*Note: `[Returned Items]` and `[Total Items Sold]` should be defined using the actual return and order-item tables and a consistent item-level counting method.*
 
-## 6. Advanced Power BI Features
+ 6. Advanced Power BI Features
 
 Implemented interactive reporting capabilities to improve dashboard usability and analytical depth.
 
-- **Data Modelling:** Structured relationships between analytical tables.
+ **Data Modelling:** Structured relationships between analytical tables.
 - **Power Query:** Data transformation and preparation.
 - **DAX:** Calculated KPIs, customer analytics, profitability, and time intelligence.
 - **Drill-through:** Detailed analysis of selected business dimensions.
@@ -286,17 +285,12 @@ Screenshots of the completed dashboard are available in the `Screenshots/` folde
 - Product, Profitability & Operations Analytics
 - Product Tooltip
 
-## 10. Download Power BI File
 
-**Power BI Desktop File (.pbix)**
-
-[Download E-Commerce Business Intelligence Dashboard](https://drive.google.com/uc?export=download&id=18iJhcSk8dajJILkJOlD6SD5fMvif-Mtz)
-
-## 11. Project Outcome
+## 10. Project Outcome
 
 Built an end-to-end interactive business intelligence solution using Power BI, combining data modelling, Power Query, DAX, customer analytics, profitability analysis, and operational reporting into a unified executive dashboard.
 
----
+
 
 **Project:** E-Commerce Business Intelligence Platform  
 **Module:** Power BI Dashboard & Business Intelligence  
