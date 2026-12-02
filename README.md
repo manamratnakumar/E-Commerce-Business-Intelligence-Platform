@@ -170,12 +170,20 @@ Developed an interactive multi-page Power BI dashboard to monitor business perfo
 
 **Dashboard Preview**
 
-![Executive Overview](06_PowerBI_Dashboard/Screenshots/Executive_Overview.png)
+## 📊 Power BI Dashboard Showcase
 
-![Customer Intelligence](06_PowerBI_Dashboard/Screenshots/Customer_Intelligence_Retention.png)
+### 1. Executive Sales & Business Performance
+![Executive Overview](06_PowerBI_Dashboard/Screenshots/Executive_Overview.webp)
 
-![Product Profitability and Operations](06_PowerBI_Dashboard/Screenshots/Product_Profitability_Operations.png)
+### 2. Customer Intelligence & Retention Analytics
+![Customer Intelligence](06_PowerBI_Dashboard/Screenshots/Customer_Intelligence.webp)
 
+### 3. Product, Profitability & Operations Analytics
+![Product Operations](06_PowerBI_Dashboard/Screenshots/Product_Profitability_Operations.webp)
+
+**Download the interactive Power BI dashboard:**
+
+[Download Power BI Dashboard (.pbix)](https://drive.google.com/file/d/18iJhcSk8dajJILkJOlD6SD5fMvif-Mtz/view?usp=drive_link)
 [Explore Power BI Dashboard](06_PowerBI_Dashboard/)
 
 [Download Power BI Dashboard (.pbix)](https://drive.google.com/uc?export=download&id=18iJhcSk8dajJILkJOlD6SD5fMvif-Mtz)
